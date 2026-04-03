@@ -1,0 +1,1 @@
+- [Bagels & Sushi Project](project_bagels_sushi.md) — Fusion restaurant in Chilpancingo, MX. Gold+charcoal palette, Playfair+DM Sans typography, art-inspired branding

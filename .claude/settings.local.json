@@ -1,0 +1,25 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls:*)",
+      "WebFetch(domain:www.facebook.com)",
+      "WebSearch",
+      "WebFetch(domain:www.ubereats.com)",
+      "WebFetch(domain:restaurantguru.com)",
+      "WebFetch(domain:menuweb.menu)",
+      "Bash(find \"D:/BAGELS&SUSHI\" -type f -not -path \"*/.claude/*\" -not -path \"*/node_modules/*\")",
+      "Bash(npm install:*)",
+      "Bash(curl -s http://localhost:4030)",
+      "Bash(find \"D:/BAGELS&SUSHI/src\" -type f)",
+      "Bash(npx next:*)",
+      "Bash(node node_modules/next/dist/bin/next build)",
+      "Bash(find \"/d/BAGELS&SUSHI/src\" -type f)",
+      "Bash(npm run:*)",
+      "Bash(node node_modules/next/dist/bin/next dev -p 4030)",
+      "WebFetch(domain:images.unsplash.com)",
+      "Bash(node -e ':*)",
+      "Bash(cmd:*)",
+      "Bash(powershell:*)"
+    ]
+  }
+}
